@@ -25,3 +25,10 @@ nav{
 .link{
     color: greenyellow;
 }
+
+#informacoes{
+    background-color: rgb(255, 0, 255);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
