@@ -12,3 +12,16 @@ header{
     height: 75px;
     padding: 20px;
 }
+
+h1{
+    color: greenyellow;
+}
+
+nav{
+    display: flex;
+    gap: 15px;
+}
+
+.link{
+    color: greenyellow;
+}
