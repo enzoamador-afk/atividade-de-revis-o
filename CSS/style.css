@@ -32,3 +32,13 @@ nav{
     flex-direction: column;
     align-items: center;
 }
+
+#h2Info{
+    color: rgb(48, 250, 102);
+    margin: 25px;
+    margin-top: 50px;
+}
+
+#h3Info{
+    color: rgb(143, 255, 143);
+}
