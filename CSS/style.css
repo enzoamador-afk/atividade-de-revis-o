@@ -49,7 +49,7 @@ nav{
     display: flex;
     flex-direction: column;
     align-items: center;
-    height: 775px;
+    height: 575px;
 }
 
 #h2Data-local{
@@ -60,4 +60,9 @@ nav{
 #h3Data-local{
     color: greenyellow;
     margin: 25px;
+}
+
+div{
+    display: flex;
+    gap: 40px;
 }
