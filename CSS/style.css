@@ -85,6 +85,15 @@ div{
     list-style: none;
 }
 
-.lis{
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(176, 13, 176);
+    height: 75px;
+    padding: 20px;
+}
 
+.h3Footer{
+    color: greenyellow;
 }
