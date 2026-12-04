@@ -43,3 +43,11 @@ nav{
 #h3Info{
     color: rgb(143, 255, 143);
 }
+
+#data-local{
+    background-color: rgb(255, 0, 255);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 775px;
+}
